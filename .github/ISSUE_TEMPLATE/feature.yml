@@ -1,0 +1,47 @@
+name: Feature
+about: Capture a feature under an epic.
+title: "[Feature] "
+labels: ["type:feature", "phase:planning", "status:triage"]
+body:
+  - type: input
+    id: parent_epic
+    attributes:
+      label: Parent Epic Issue
+      description: Reference the parent epic number, e.g. #123
+      placeholder: "#"
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Feature Objective
+    validations:
+      required: true
+  - type: textarea
+    id: scenarios
+    attributes:
+      label: User Scenarios
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+    validations:
+      required: false
+  - type: textarea
+    id: test_strategy
+    attributes:
+      label: Verification Strategy
+      description: How do we verify this feature?
+    validations:
+      required: true

@@ -1,0 +1,38 @@
+name: Task
+about: Capture an executable implementation task.
+title: "[Task] "
+labels: ["type:task", "phase:implementation", "status:triage"]
+body:
+  - type: input
+    id: parent_feature
+    attributes:
+      label: Parent Feature Issue
+      description: Reference the parent feature number, e.g. #456
+      placeholder: "#"
+    validations:
+      required: true
+  - type: textarea
+    id: intent
+    attributes:
+      label: Implementation Intent
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+    validations:
+      required: true
+  - type: textarea
+    id: dod
+    attributes:
+      label: Definition of Done Checklist
+      placeholder: |
+        - [ ] Code implemented
+        - [ ] Tests added/updated
+        - [ ] Docs updated (wiki if needed)
+    validations:
+      required: true

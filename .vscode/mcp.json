@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/"
+    },
+    "github-copilot-spaces": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/x/copilot_spaces"
+    }
+  }
+}

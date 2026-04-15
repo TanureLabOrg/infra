@@ -1,0 +1,48 @@
+name: Epic
+about: Capture a business objective with measurable outcomes.
+title: "[Epic] "
+labels: ["type:epic", "phase:specification", "status:triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What user/business problem are we solving?
+    validations:
+      required: true
+  - type: textarea
+    id: outcomes
+    attributes:
+      label: Expected Outcomes
+      description: Which outcomes define success?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: List objective acceptance criteria.
+      placeholder: |
+        - [ ] Criterion 1
+        - [ ] Criterion 2
+    validations:
+      required: true
+  - type: textarea
+    id: nfr
+    attributes:
+      label: Non-Functional Requirements
+      description: Performance, security, reliability, accessibility constraints.
+    validations:
+      required: false
+  - type: textarea
+    id: scope
+    attributes:
+      label: In Scope / Out of Scope
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and Assumptions
+    validations:
+      required: false

@@ -1,0 +1,10 @@
+workflow:
+  mode: issues-first
+  allowed_modes:
+    - issues-first
+    - hybrid
+    - markdown-first
+  policy:
+    require_architecture_issue_for_cross_cutting_change: true
+    require_acceptance_criteria_on_all_work_items: true
+    require_parent_links_for_feature_and_task: true

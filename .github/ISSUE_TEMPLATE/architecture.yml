@@ -1,0 +1,48 @@
+name: Architecture Decision
+about: Record architecture decision context, choice, and tradeoffs.
+title: "[Architecture] "
+labels: ["type:architecture", "phase:planning", "status:triage"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Decision Context
+      description: What constraint or decision is needed?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options Considered
+      description: List alternatives and rationale.
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Chosen Decision
+    validations:
+      required: true
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Tradeoffs and Consequences
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Linked Epic/Feature Issues
+      description: Reference related issues, e.g. #123, #456
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] Decision documented
+        - [ ] Impacted components identified
+        - [ ] Verification approach documented
+    validations:
+      required: true

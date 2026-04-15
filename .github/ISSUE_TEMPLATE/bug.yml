@@ -1,0 +1,39 @@
+name: Bug
+about: Report a defect with clear reproduction and verification criteria.
+title: "[Bug] "
+labels: ["type:bug", "phase:verification", "status:triage"]
+body:
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction Steps
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact and Scope
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Fix Acceptance Criteria
+      placeholder: |
+        - [ ] Root cause identified
+        - [ ] Fix validated
+        - [ ] Regression risk addressed
+    validations:
+      required: true
